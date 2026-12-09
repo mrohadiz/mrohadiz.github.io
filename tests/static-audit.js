@@ -3,6 +3,7 @@ const fs = require('fs');
 const path = require('path');
 
 const baseURL = 'https://mrohadiz.github.io';
+const trustedBaseOrigin = new URL(baseURL).origin;
 const pagesToTest = [
   '/',
   '/about',
@@ -94,7 +95,14 @@ async function checkPage(path) {
         continue;
       }
 
-      if (fullUrl.startsWith(baseURL)) {
+      let parsedFullUrl;
+      try {
+        parsedFullUrl = new URL(fullUrl);
+      } catch (e) {
+        continue;
+      }
+
+      if (parsedFullUrl.origin === trustedBaseOrigin) {
         if (!visited.has(fullUrl)) {
           let checkRes = await fetch(fullUrl, { method: 'HEAD' }).catch(() => null);
           if (!checkRes) {
