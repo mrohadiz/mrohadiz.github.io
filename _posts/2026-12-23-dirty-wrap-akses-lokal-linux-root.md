@@ -11,6 +11,7 @@ tags:
   - privilege-escalation
   - kernel-security
 excerpt: "Pengujian CVE-2026-145930 pada server nyata menunjukkan bahwa akses lokal dengan hak terbatas dapat berkembang menjadi akses root. Hasil pengujian ini menjadi pengingat bahwa keamanan kernel perlu diverifikasi melalui kondisi sistem dan mitigasi yang benar-benar diterapkan."
+image: /assets/images/og/2026-12-23-dirty-wrap-akses-lokal-linux-root.png
 ---
 
 # Dirty Wrap: Ketika Akses Lokal Linux Menjadi Root
