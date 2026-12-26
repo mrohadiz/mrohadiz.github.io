@@ -12,6 +12,7 @@ tags:
   - control-problem
   - decision-intelligence
 excerpt: "AGI dan ASI belum ada. Tetapi pertanyaan kendalinya sudah bisa diajukan sekarang: bagaimana mengendalikan sistem yang lebih pintar dari pengendalinya? Yang perlu ditakuti bukan robot jahat, melainkan kehilangan kendali."
+image: /assets/images/og/2026-12-26-bukan-robot-jahat-melainkan-kehilangan-kendali.png
 ---
 
 # Bukan Robot Jahat, Melainkan Kehilangan Kendali
