@@ -10,6 +10,8 @@ badge-class: badge-primary
 permalink: /about/
 ---
 
+<img src="{{ '/assets/images/m-rohadiz.svg' | relative_url }}" alt="M. Rohadiz" width="160" height="160" style="border-radius: 50%; object-fit: cover; border: 2px solid var(--color-border-strong); margin-bottom: var(--space-4);">
+
 Saya **M. Rohadiz**, seorang **Software Architect**. Sebagian besar pekerjaan saya adalah merancang sistem teknis yang membantu orang mengambil keputusan dengan lebih baik — dari cara data dikumpulkan, bagaimana disajikan, sampai bagaimana keputusan dipertanggungjawabkan.
 
 Situs ini adalah tempat saya mencatat observasi: proses berpikir, eksperimen sistem, dan hal-hal yang sering disalahpahami ketika sistem, data, dan keputusan bertemu.
