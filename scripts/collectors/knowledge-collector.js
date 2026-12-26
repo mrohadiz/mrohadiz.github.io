@@ -85,6 +85,10 @@ async function main() {
           const [, year, month, day, slug] = dateMatch;
           url = `/${year}/${month}/${day}/${slug}/`;
         }
+        // Frontmatter permalink wins over the generated URL (migrated posts)
+        if (frontmatter.permalink) {
+          url = frontmatter.permalink.startsWith('/') ? frontmatter.permalink : '/' + frontmatter.permalink;
+        }
         
         posts.push({
           title: frontmatter.title || file.replace(/^\d{4}-\d{2}-\d{2}-/, '').replace(/\.\w+$/, ''),
