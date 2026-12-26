@@ -1073,6 +1073,8 @@
     }
 
     let dims = resizeCanvas();
+    const isMobile = dims.width < 640;
+    const scale = isMobile ? 0.55 : 1;
     window.addEventListener('resize', () => {
       dims = resizeCanvas();
     });
@@ -1096,8 +1098,8 @@
       defaults.successColor,
       defaults.warningColor,
       defaults.dangerColor,
-      '#8B5CF6',
-      '#EC4899'
+      '#4A4640',
+      '#6B6862'
     ];
 
     const categoryColors = {};
@@ -1117,7 +1119,7 @@
         id: 'cat-' + idx,
         label: cat.name,
         type: 'category',
-        radius: 28 + Math.min(cat.count * 2, 20),
+        radius: (28 + Math.min(cat.count * 2, 20)) * scale,
         color: color,
         count: cat.count,
         x: dims.width * (0.15 + Math.random() * 0.7),
@@ -1159,12 +1161,12 @@
     if (nodes.length === 0) return;
 
     // Force simulation parameters
-    const REPULSION = 8000;
+    const REPULSION = isMobile ? 3500 : 8000;
     const ATTRACTION = 0.005;
     const CENTERING = 0.02;
     const DAMPING = 0.85;
     const MIN_VELOCITY = 0.1;
-    const REST_LENGTH = 120;
+    const REST_LENGTH = isMobile ? 70 : 120;
 
     let hoveredNode = null;
     let animationId = null;
@@ -1175,7 +1177,7 @@
     function simulateForces() {
       const centerX = dims.width / 2;
       const centerY = dims.height / 2;
-      const padding = 80;
+      const padding = isMobile ? 36 : 80;
 
       // Repulsion (Coulomb's law)
       for (let i = 0; i < nodes.length; i++) {
@@ -1297,7 +1299,7 @@
         // Main circle
         ctx.beginPath();
         ctx.arc(node.x, node.y, r, 0, Math.PI * 2);
-        ctx.fillStyle = node.color + 'CC';
+        ctx.fillStyle = node.color + '99';
         ctx.fill();
         
         // Border
