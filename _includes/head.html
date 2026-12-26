@@ -59,7 +59,7 @@
 
 <!-- Theme Color -->
 <meta name="theme-color" content="#1A1A1A" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#F7F3ED" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#F7F4EE" media="(prefers-color-scheme: light)">
 
 <!-- DNS Prefetch & Preconnect -->
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -69,6 +69,7 @@
 <link rel="preconnect" href="https://api.kreasiads.com">
 <link rel="dns-prefetch" href="https://api.kreasiads.com">
 
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Inter:wght@400..700&family=JetBrains+Mono:wght@400..700&display=swap">
 <!-- Stylesheet -->
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">
 
@@ -84,17 +85,17 @@
 <!-- Inline critical CSS for above-the-fold content -->
 <style>
   html:not([data-theme="dark"]) {
-    --color-bg: #F7F3ED;
-    --color-text-primary: #2C2416;
-    --color-text-secondary: #5D5242;
-    --color-primary: #4A6B7B;
+    --color-bg: #F7F4EE;
+    --color-text-primary: #2B2B2B;
+    --color-text-secondary: #4A4640;
+    --color-primary: #B07A3F;
     --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   }
   [data-theme="dark"] {
     --color-bg: #1A1A1A;
     --color-text-primary: #E8E0D4;
     --color-text-secondary: #C4BAA8;
-    --color-primary: #8BAABA;
+    --color-primary: #D9A86C;
     --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   }
   body { margin: 0; font-family: var(--font-sans); background: var(--color-bg); color: var(--color-text-primary); }
